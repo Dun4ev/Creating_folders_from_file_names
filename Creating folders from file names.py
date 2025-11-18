@@ -6,8 +6,8 @@ import re
 import logging
 
 # Пути к папкам
-source_folder = r'D:\OneDrive - CT DOO\work CT\40_Тендера и перспектива\_Банат\_Банат. Части частей\Package Compressor Systema\03 Izrada P &ID dijagrama, revizija 0_06.10.2025\P&ID REV. 00'
-target_folder = r'D:\OneDrive - CT DOO\work CT\40_Тендера и перспектива\_Банат\_Банат. Части частей\Package Compressor Systema\03 Izrada P &ID dijagrama, revizija 0_06.10.2025\1'
+source_folder = r'D:\OneDrive - CT DOO\work CT\40_Тендера и перспектива\_Банат\_Банат. Части частей\Package Compressor Systema\06 Data sheets of equipment 10.10.2025\DATA SHEETS'
+target_folder = r'D:\OneDrive - CT DOO\work CT\40_Тендера и перспектива\_Банат\_Банат. Части частей\Package Compressor Systema\06 Data sheets of equipment 10.10.2025\DATA SHEETS1'
 
 # Настройка логирования с перезаписью файла
 log_file = 'file_copy_log.txt'
