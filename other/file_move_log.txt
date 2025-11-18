@@ -1,0 +1,462 @@
+2024-10-01 23:41:51,793 - INFO - Начинаем перемещение файлов из D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123 в D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123
+2024-10-01 23:41:51,793 - INFO - Будет создано 199 папок.
+2024-10-01 23:41:51,819 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2001C_501A
+2024-10-01 23:41:51,820 - INFO - Файл VT-2001C_501A_0.zip уже существует в папке VT-2001C_501A, пропускаем перемещение.
+2024-10-01 23:41:51,820 - INFO - Файл VT-2001C_501A_1.zip уже существует в папке VT-2001C_501A, пропускаем перемещение.
+2024-10-01 23:41:51,820 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5002B_501A
+2024-10-01 23:41:51,821 - INFO - Файл VT-5002B_501A_0.zip уже существует в папке VT-5002B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,821 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-3005F_501A
+2024-10-01 23:41:51,822 - INFO - Файл PG-3005F_501A_0.zip уже существует в папке PG-3005F_501A, пропускаем перемещение.
+2024-10-01 23:41:51,823 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5056F_503A
+2024-10-01 23:41:51,825 - INFO - Файл VT-5056F_503A_0.zip уже существует в папке VT-5056F_503A, пропускаем перемещение.
+2024-10-01 23:41:51,825 - INFO - Файл VT-5056F_503A_1.zip уже существует в папке VT-5056F_503A, пропускаем перемещение.
+2024-10-01 23:41:51,826 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3008B_501A
+2024-10-01 23:41:51,827 - INFO - Файл VT-3008B_501A_0.zip уже существует в папке VT-3008B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,827 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2003E_501A
+2024-10-01 23:41:51,828 - INFO - Файл VT-2003E_501A_0.zip уже существует в папке VT-2003E_501A, пропускаем перемещение.
+2024-10-01 23:41:51,829 - INFO - Файл VT-2003E_501A_1.zip уже существует в папке VT-2003E_501A, пропускаем перемещение.
+2024-10-01 23:41:51,830 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5062E_504A
+2024-10-01 23:41:51,832 - INFO - Файл VT-5062E_504A_0.zip уже существует в папке VT-5062E_504A, пропускаем перемещение.
+2024-10-01 23:41:51,832 - INFO - Файл VT-5062E_504A_1.zip уже существует в папке VT-5062E_504A, пропускаем перемещение.
+2024-10-01 23:41:51,833 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5062A_504A
+2024-10-01 23:41:51,834 - INFO - Файл VT-5062A_504A_0.zip уже существует в папке VT-5062A_504A, пропускаем перемещение.
+2024-10-01 23:41:51,834 - INFO - Файл VT-5062A_504A_1.zip уже существует в папке VT-5062A_504A, пропускаем перемещение.
+2024-10-01 23:41:51,835 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5059A_503A
+2024-10-01 23:41:51,836 - INFO - Файл VT-5059A_503A_0.zip уже существует в папке VT-5059A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,836 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5075B_501A
+2024-10-01 23:41:51,838 - INFO - Файл VT-5075B_501A_0.zip уже существует в папке VT-5075B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,838 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5060F_503A
+2024-10-01 23:41:51,839 - INFO - Файл VT-5060F_503A_0.zip уже существует в папке VT-5060F_503A, пропускаем перемещение.
+2024-10-01 23:41:51,840 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5008C_503A
+2024-10-01 23:41:51,841 - INFO - Файл VT-5008C_503A_0.zip уже существует в папке VT-5008C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,841 - INFO - Файл VT-5008C_503A_1.zip уже существует в папке VT-5008C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,841 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5084B_504U
+2024-10-01 23:41:51,843 - INFO - Файл VT-5084B_504U_0.zip уже существует в папке VT-5084B_504U, пропускаем перемещение.
+2024-10-01 23:41:51,844 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2008B_501A
+2024-10-01 23:41:51,845 - INFO - Файл VT-2008B_501A_0.zip уже существует в папке VT-2008B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,845 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3008A_501A
+2024-10-01 23:41:51,846 - INFO - Файл VT-3008A_501A_0.zip уже существует в папке VT-3008A_501A, пропускаем перемещение.
+2024-10-01 23:41:51,846 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5056D_503A
+2024-10-01 23:41:51,847 - INFO - Файл VT-5056D_503A_0.zip уже существует в папке VT-5056D_503A, пропускаем перемещение.
+2024-10-01 23:41:51,847 - INFO - Файл VT-5056D_503A_1.zip уже существует в папке VT-5056D_503A, пропускаем перемещение.
+2024-10-01 23:41:51,848 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2003B_501A
+2024-10-01 23:41:51,848 - INFO - Файл VT-2003B_501A_0.zip уже существует в папке VT-2003B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,848 - INFO - Файл VT-2003B_501A_1.zip уже существует в папке VT-2003B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,848 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-1005B_501A
+2024-10-01 23:41:51,850 - INFO - Файл PG-1005B_501A_0.zip уже существует в папке PG-1005B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,850 - INFO - Файл PG-1005B_501A_0.zip уже существует в папке PG-1005B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,850 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-2005E_501A
+2024-10-01 23:41:51,851 - INFO - Файл PG-2005E_501A_0.zip уже существует в папке PG-2005E_501A, пропускаем перемещение.
+2024-10-01 23:41:51,852 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3003A_501A
+2024-10-01 23:41:51,853 - INFO - Файл VT-3003A_501A_0.zip уже существует в папке VT-3003A_501A, пропускаем перемещение.
+2024-10-01 23:41:51,853 - INFO - Файл VT-3003A_501A_1.zip уже существует в папке VT-3003A_501A, пропускаем перемещение.
+2024-10-01 23:41:51,853 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1003A_501A
+2024-10-01 23:41:51,854 - INFO - Файл VT-1003A_501A_0.zip уже существует в папке VT-1003A_501A, пропускаем перемещение.
+2024-10-01 23:41:51,854 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5080A_503A
+2024-10-01 23:41:51,855 - INFO - Файл VT-5080A_503A_0.zip уже существует в папке VT-5080A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,855 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-2005A_501A
+2024-10-01 23:41:51,856 - INFO - Файл PG-2005A_501A_0.zip уже существует в папке PG-2005A_501A, пропускаем перемещение.
+2024-10-01 23:41:51,856 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-2005C_501A
+2024-10-01 23:41:51,857 - INFO - Файл PG-2005C_501A_0.zip уже существует в папке PG-2005C_501A, пропускаем перемещение.
+2024-10-01 23:41:51,858 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5009B_504A
+2024-10-01 23:41:51,859 - INFO - Файл VT-5009B_504A_0.zip уже существует в папке VT-5009B_504A, пропускаем перемещение.
+2024-10-01 23:41:51,859 - INFO - Файл VT-5009B_504A_1.zip уже существует в папке VT-5009B_504A, пропускаем перемещение.
+2024-10-01 23:41:51,859 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5080B_503A
+2024-10-01 23:41:51,860 - INFO - Файл VT-5080B_503A_0.zip уже существует в папке VT-5080B_503A, пропускаем перемещение.
+2024-10-01 23:41:51,861 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5001E_501A
+2024-10-01 23:41:51,862 - INFO - Файл VT-5001E_501A_0.zip уже существует в папке VT-5001E_501A, пропускаем перемещение.
+2024-10-01 23:41:51,862 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2001B_501A
+2024-10-01 23:41:51,863 - INFO - Файл VT-2001B_501A_0.zip уже существует в папке VT-2001B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,863 - INFO - Файл VT-2001B_501A_1.zip уже существует в папке VT-2001B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,863 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5002D_501A
+2024-10-01 23:41:51,864 - INFO - Файл VT-5002D_501A_0.zip уже существует в папке VT-5002D_501A, пропускаем перемещение.
+2024-10-01 23:41:51,865 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5002G_501A
+2024-10-01 23:41:51,866 - INFO - Файл VT-5002G_501A_0.zip уже существует в папке VT-5002G_501A, пропускаем перемещение.
+2024-10-01 23:41:51,866 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5056A_503A
+2024-10-01 23:41:51,867 - INFO - Файл VT-5056A_503A_0.zip уже существует в папке VT-5056A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,867 - INFO - Файл VT-5056A_503A_1.zip уже существует в папке VT-5056A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,867 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5008B_503A
+2024-10-01 23:41:51,868 - INFO - Файл VT-5008B_503A_0.zip уже существует в папке VT-5008B_503A, пропускаем перемещение.
+2024-10-01 23:41:51,868 - INFO - Файл VT-5008B_503A_1.zip уже существует в папке VT-5008B_503A, пропускаем перемещение.
+2024-10-01 23:41:51,868 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5063C_503A
+2024-10-01 23:41:51,869 - INFO - Файл VT-5063C_503A_0.zip уже существует в папке VT-5063C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,869 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-3005B_501A
+2024-10-01 23:41:51,870 - INFO - Файл PG-3005B_501A_0.zip уже существует в папке PG-3005B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,871 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5080C_503A
+2024-10-01 23:41:51,872 - INFO - Файл VT-5080C_503A_0.zip уже существует в папке VT-5080C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,872 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5080F_503A
+2024-10-01 23:41:51,873 - INFO - Файл VT-5080F_503A_0.zip уже существует в папке VT-5080F_503A, пропускаем перемещение.
+2024-10-01 23:41:51,873 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5080E_503A
+2024-10-01 23:41:51,874 - INFO - Файл VT-5080E_503A_0.zip уже существует в папке VT-5080E_503A, пропускаем перемещение.
+2024-10-01 23:41:51,874 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5003H_501A
+2024-10-01 23:41:51,876 - INFO - Файл VT-5003H_501A_0.zip уже существует в папке VT-5003H_501A, пропускаем перемещение.
+2024-10-01 23:41:51,876 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5084A_504U
+2024-10-01 23:41:51,877 - INFO - Файл VT-5084A_504U_0.zip уже существует в папке VT-5084A_504U, пропускаем перемещение.
+2024-10-01 23:41:51,877 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5054C_503A
+2024-10-01 23:41:51,878 - INFO - Файл VT-5054C_503A_0.zip уже существует в папке VT-5054C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,878 - INFO - Файл VT-5054C_503A_1.zip уже существует в папке VT-5054C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,879 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3003D_501A
+2024-10-01 23:41:51,880 - INFO - Файл VT-3003D_501A_0.zip уже существует в папке VT-3003D_501A, пропускаем перемещение.
+2024-10-01 23:41:51,880 - INFO - Файл VT-3003D_501A_1.zip уже существует в папке VT-3003D_501A, пропускаем перемещение.
+2024-10-01 23:41:51,880 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5020C_503A
+2024-10-01 23:41:51,881 - INFO - Файл VT-5020C_503A_0.zip уже существует в папке VT-5020C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,881 - INFO - Файл VT-5020C_503A_1.zip уже существует в папке VT-5020C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,881 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5002A_501A
+2024-10-01 23:41:51,882 - INFO - Файл VT-5002A_501A_0.zip уже существует в папке VT-5002A_501A, пропускаем перемещение.
+2024-10-01 23:41:51,882 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5003A_501A
+2024-10-01 23:41:51,922 - INFO - Файл VT-5003A_501A_0.zip уже существует в папке VT-5003A_501A, пропускаем перемещение.
+2024-10-01 23:41:51,922 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\FW-5015A_503A
+2024-10-01 23:41:51,924 - INFO - Файл FW-5015A_503A_0.zip уже существует в папке FW-5015A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,924 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5062C_504A
+2024-10-01 23:41:51,926 - INFO - Файл VT-5062C_504A_0.zip уже существует в папке VT-5062C_504A, пропускаем перемещение.
+2024-10-01 23:41:51,926 - INFO - Файл VT-5062C_504A_1.zip уже существует в папке VT-5062C_504A, пропускаем перемещение.
+2024-10-01 23:41:51,926 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5073A_501U
+2024-10-01 23:41:51,927 - INFO - Файл VT-5073A_501U_0.zip уже существует в папке VT-5073A_501U, пропускаем перемещение.
+2024-10-01 23:41:51,927 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5004D_501A
+2024-10-01 23:41:51,928 - INFO - Файл VT-5004D_501A_0.zip уже существует в папке VT-5004D_501A, пропускаем перемещение.
+2024-10-01 23:41:51,928 - INFO - Файл VT-5004D_501A_1.zip уже существует в папке VT-5004D_501A, пропускаем перемещение.
+2024-10-01 23:41:51,928 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5083A_501U
+2024-10-01 23:41:51,930 - INFO - Файл VT-5083A_501U_0.zip уже существует в папке VT-5083A_501U, пропускаем перемещение.
+2024-10-01 23:41:51,931 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-2005D_501A
+2024-10-01 23:41:51,937 - INFO - Файл PG-2005D_501A_0.zip уже существует в папке PG-2005D_501A, пропускаем перемещение.
+2024-10-01 23:41:51,938 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5057A_503A
+2024-10-01 23:41:51,940 - INFO - Файл VT-5057A_503A_0.zip уже существует в папке VT-5057A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,940 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5092B_503A
+2024-10-01 23:41:51,943 - INFO - Файл VT-5092B_503A_0.zip уже существует в папке VT-5092B_503A, пропускаем перемещение.
+2024-10-01 23:41:51,944 - INFO - Файл VT-5092B_503A_1.zip уже существует в папке VT-5092B_503A, пропускаем перемещение.
+2024-10-01 23:41:51,944 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5060E_503A
+2024-10-01 23:41:51,945 - INFO - Файл VT-5060E_503A_0.zip уже существует в папке VT-5060E_503A, пропускаем перемещение.
+2024-10-01 23:41:51,945 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5076C_501A
+2024-10-01 23:41:51,946 - INFO - Файл VT-5076C_501A_0.zip уже существует в папке VT-5076C_501A, пропускаем перемещение.
+2024-10-01 23:41:51,946 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5003E_501A
+2024-10-01 23:41:51,947 - INFO - Файл VT-5003E_501A_0.zip уже существует в папке VT-5003E_501A, пропускаем перемещение.
+2024-10-01 23:41:51,947 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2003D_501A
+2024-10-01 23:41:51,948 - INFO - Файл VT-2003D_501A_0.zip уже существует в папке VT-2003D_501A, пропускаем перемещение.
+2024-10-01 23:41:51,948 - INFO - Файл VT-2003D_501A_1.zip уже существует в папке VT-2003D_501A, пропускаем перемещение.
+2024-10-01 23:41:51,948 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5054A_503A
+2024-10-01 23:41:51,950 - INFO - Файл VT-5054A_503A_0.zip уже существует в папке VT-5054A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,950 - INFO - Файл VT-5054A_503A_1.zip уже существует в папке VT-5054A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,950 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5005D_501A
+2024-10-01 23:41:51,951 - INFO - Файл VT-5005D_501A_0.zip уже существует в папке VT-5005D_501A, пропускаем перемещение.
+2024-10-01 23:41:51,951 - INFO - Файл VT-5005D_501A_1.zip уже существует в папке VT-5005D_501A, пропускаем перемещение.
+2024-10-01 23:41:51,951 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5056C_503A
+2024-10-01 23:41:51,952 - INFO - Файл VT-5056C_503A_0.zip уже существует в папке VT-5056C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,952 - INFO - Файл VT-5056C_503A_1.zip уже существует в папке VT-5056C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,952 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5083B_501U
+2024-10-01 23:41:51,953 - INFO - Файл VT-5083B_501U_0.zip уже существует в папке VT-5083B_501U, пропускаем перемещение.
+2024-10-01 23:41:51,954 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1004A_501A
+2024-10-01 23:41:51,955 - INFO - Файл VT-1004A_501A_0.zip уже существует в папке VT-1004A_501A, пропускаем перемещение.
+2024-10-01 23:41:51,955 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2003A_501A
+2024-10-01 23:41:51,956 - INFO - Файл VT-2003A_501A_0.zip уже существует в папке VT-2003A_501A, пропускаем перемещение.
+2024-10-01 23:41:51,956 - INFO - Файл VT-2003A_501A_1.zip уже существует в папке VT-2003A_501A, пропускаем перемещение.
+2024-10-01 23:41:51,956 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5085A_504U
+2024-10-01 23:41:51,957 - INFO - Файл VT-5085A_504U_0.zip уже существует в папке VT-5085A_504U, пропускаем перемещение.
+2024-10-01 23:41:51,957 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3007B_501A
+2024-10-01 23:41:51,959 - INFO - Файл VT-3007B_501A_0.zip уже существует в папке VT-3007B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,960 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5090B_504U
+2024-10-01 23:41:51,961 - INFO - Файл VT-5090B_504U_0.zip уже существует в папке VT-5090B_504U, пропускаем перемещение.
+2024-10-01 23:41:51,961 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5013A_504A
+2024-10-01 23:41:51,962 - INFO - Файл VT-5013A_504A_0.zip уже существует в папке VT-5013A_504A, пропускаем перемещение.
+2024-10-01 23:41:51,962 - INFO - Файл VT-5013A_504A_1.zip уже существует в папке VT-5013A_504A, пропускаем перемещение.
+2024-10-01 23:41:51,962 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5059D_503A
+2024-10-01 23:41:51,963 - INFO - Файл VT-5059D_503A_0.zip уже существует в папке VT-5059D_503A, пропускаем перемещение.
+2024-10-01 23:41:51,963 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-2005F_501A
+2024-10-01 23:41:51,964 - INFO - Файл PG-2005F_501A_0.zip уже существует в папке PG-2005F_501A, пропускаем перемещение.
+2024-10-01 23:41:51,965 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5059L_503A
+2024-10-01 23:41:51,966 - INFO - Файл VT-5059L_503A_0.zip уже существует в папке VT-5059L_503A, пропускаем перемещение.
+2024-10-01 23:41:51,966 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5002C_501A
+2024-10-01 23:41:51,967 - INFO - Файл VT-5002C_501A_0.zip уже существует в папке VT-5002C_501A, пропускаем перемещение.
+2024-10-01 23:41:51,967 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5004B_501A
+2024-10-01 23:41:51,968 - INFO - Файл VT-5004B_501A_0.zip уже существует в папке VT-5004B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,968 - INFO - Файл VT-5004B_501A_1.zip уже существует в папке VT-5004B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,968 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5008A_503A
+2024-10-01 23:41:51,969 - INFO - Файл VT-5008A_503A_0.zip уже существует в папке VT-5008A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,969 - INFO - Файл VT-5008A_503A_1.zip уже существует в папке VT-5008A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,969 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5092A_503A
+2024-10-01 23:41:51,970 - INFO - Файл VT-5092A_503A_0.zip уже существует в папке VT-5092A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,971 - INFO - Файл VT-5092A_503A_1.zip уже существует в папке VT-5092A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,971 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5054F_503A
+2024-10-01 23:41:51,972 - INFO - Файл VT-5054F_503A_0.zip уже существует в папке VT-5054F_503A, пропускаем перемещение.
+2024-10-01 23:41:51,972 - INFO - Файл VT-5054F_503A_1.zip уже существует в папке VT-5054F_503A, пропускаем перемещение.
+2024-10-01 23:41:51,972 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5060A_503A
+2024-10-01 23:41:51,973 - INFO - Файл VT-5060A_503A_0.zip уже существует в папке VT-5060A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,973 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5064C_503A
+2024-10-01 23:41:51,974 - INFO - Файл VT-5064C_503A_0.zip уже существует в папке VT-5064C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,974 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1008B_501A
+2024-10-01 23:41:51,976 - INFO - Файл VT-1008B_501A_0.zip уже существует в папке VT-1008B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,976 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5060B_503A
+2024-10-01 23:41:51,977 - INFO - Файл VT-5060B_503A_0.zip уже существует в папке VT-5060B_503A, пропускаем перемещение.
+2024-10-01 23:41:51,977 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1001A_501A
+2024-10-01 23:41:51,978 - INFO - Файл VT-1001A_501A_0.zip уже существует в папке VT-1001A_501A, пропускаем перемещение.
+2024-10-01 23:41:51,979 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5080D_503A
+2024-10-01 23:41:51,980 - INFO - Файл VT-5080D_503A_0.zip уже существует в папке VT-5080D_503A, пропускаем перемещение.
+2024-10-01 23:41:51,980 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1007A_501A
+2024-10-01 23:41:51,981 - INFO - Файл VT-1007A_501A_0.zip уже существует в папке VT-1007A_501A, пропускаем перемещение.
+2024-10-01 23:41:51,981 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5019B_503A
+2024-10-01 23:41:51,982 - INFO - Файл VT-5019B_503A_0.zip уже существует в папке VT-5019B_503A, пропускаем перемещение.
+2024-10-01 23:41:51,982 - INFO - Файл VT-5019B_503A_1.zip уже существует в папке VT-5019B_503A, пропускаем перемещение.
+2024-10-01 23:41:51,983 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5056E_503A
+2024-10-01 23:41:51,984 - INFO - Файл VT-5056E_503A_0.zip уже существует в папке VT-5056E_503A, пропускаем перемещение.
+2024-10-01 23:41:51,984 - INFO - Файл VT-5056E_503A_1.zip уже существует в папке VT-5056E_503A, пропускаем перемещение.
+2024-10-01 23:41:51,984 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5020A_503A
+2024-10-01 23:41:51,985 - INFO - Файл VT-5020A_503A_0.zip уже существует в папке VT-5020A_503A, пропускаем перемещение.
+2024-10-01 23:41:51,985 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5005B_501A
+2024-10-01 23:41:51,986 - INFO - Файл VT-5005B_501A_0.zip уже существует в папке VT-5005B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,986 - INFO - Файл VT-5005B_501A_1.zip уже существует в папке VT-5005B_501A, пропускаем перемещение.
+2024-10-01 23:41:51,986 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5004C_501A
+2024-10-01 23:41:51,987 - INFO - Файл VT-5004C_501A_0.zip уже существует в папке VT-5004C_501A, пропускаем перемещение.
+2024-10-01 23:41:51,987 - INFO - Файл VT-5004C_501A_1.zip уже существует в папке VT-5004C_501A, пропускаем перемещение.
+2024-10-01 23:41:51,987 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5092C_503A
+2024-10-01 23:41:51,988 - INFO - Файл VT-5092C_503A_0.zip уже существует в папке VT-5092C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,988 - INFO - Файл VT-5092C_503A_1.zip уже существует в папке VT-5092C_503A, пропускаем перемещение.
+2024-10-01 23:41:51,989 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5059E_503A
+2024-10-01 23:41:51,991 - INFO - Файл VT-5059E_503A_0.zip уже существует в папке VT-5059E_503A, пропускаем перемещение.
+2024-10-01 23:41:51,991 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5001D_501A
+2024-10-01 23:41:51,992 - INFO - Файл VT-5001D_501A_0.zip уже существует в папке VT-5001D_501A, пропускаем перемещение.
+2024-10-01 23:41:51,993 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5059H_503A
+2024-10-01 23:41:51,994 - INFO - Файл VT-5059H_503A_0.zip уже существует в папке VT-5059H_503A, пропускаем перемещение.
+2024-10-01 23:41:51,994 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3001C_501A
+2024-10-01 23:41:51,995 - INFO - Файл VT-3001C_501A_0.zip уже существует в папке VT-3001C_501A, пропускаем перемещение.
+2024-10-01 23:41:51,995 - INFO - Файл VT-3001C_501A_1.zip уже существует в папке VT-3001C_501A, пропускаем перемещение.
+2024-10-01 23:41:51,995 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5001C_501A
+2024-10-01 23:41:51,996 - INFO - Файл VT-5001C_501A_0.zip уже существует в папке VT-5001C_501A, пропускаем перемещение.
+2024-10-01 23:41:51,996 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5002H_501A
+2024-10-01 23:41:51,997 - INFO - Файл VT-5002H_501A_0.zip уже существует в папке VT-5002H_501A, пропускаем перемещение.
+2024-10-01 23:41:51,998 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5003D_501A
+2024-10-01 23:41:51,999 - INFO - Файл VT-5003D_501A_0.zip уже существует в папке VT-5003D_501A, пропускаем перемещение.
+2024-10-01 23:41:51,999 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1003C_501A
+2024-10-01 23:41:52,000 - INFO - Файл VT-1003C_501A_0.zip уже существует в папке VT-1003C_501A, пропускаем перемещение.
+2024-10-01 23:41:52,000 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1003B_501A
+2024-10-01 23:41:52,001 - INFO - Файл VT-1003B_501A_0.zip уже существует в папке VT-1003B_501A, пропускаем перемещение.
+2024-10-01 23:41:52,001 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5005A_501A
+2024-10-01 23:41:52,002 - INFO - Файл VT-5005A_501A_0.zip уже существует в папке VT-5005A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,002 - INFO - Файл VT-5005A_501A_1.zip уже существует в папке VT-5005A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,002 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5012B_504A
+2024-10-01 23:41:52,003 - INFO - Файл VT-5012B_504A_0.zip уже существует в папке VT-5012B_504A, пропускаем перемещение.
+2024-10-01 23:41:52,003 - INFO - Файл VT-5012B_504A_1.zip уже существует в папке VT-5012B_504A, пропускаем перемещение.
+2024-10-01 23:41:52,003 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5004A_501A
+2024-10-01 23:41:52,004 - INFO - Файл VT-5004A_501A_0.zip уже существует в папке VT-5004A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,005 - INFO - Файл VT-5004A_501A_1.zip уже существует в папке VT-5004A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,005 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5055B_503A
+2024-10-01 23:41:52,006 - INFO - Файл VT-5055B_503A_0.zip уже существует в папке VT-5055B_503A, пропускаем перемещение.
+2024-10-01 23:41:52,006 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5063A_503A
+2024-10-01 23:41:52,007 - INFO - Файл VT-5063A_503A_0.zip уже существует в папке VT-5063A_503A, пропускаем перемещение.
+2024-10-01 23:41:52,007 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5039A_503A
+2024-10-01 23:41:52,009 - INFO - Файл VT-5039A_503A_0.zip уже существует в папке VT-5039A_503A, пропускаем перемещение.
+2024-10-01 23:41:52,009 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-5097B_501A
+2024-10-01 23:41:52,010 - INFO - Файл PG-5097B_501A_0.zip уже существует в папке PG-5097B_501A, пропускаем перемещение.
+2024-10-01 23:41:52,011 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5002F_501A
+2024-10-01 23:41:52,012 - INFO - Файл VT-5002F_501A_0.zip уже существует в папке VT-5002F_501A, пропускаем перемещение.
+2024-10-01 23:41:52,012 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5057B_503A
+2024-10-01 23:41:52,013 - INFO - Файл VT-5057B_503A_0.zip уже существует в папке VT-5057B_503A, пропускаем перемещение.
+2024-10-01 23:41:52,013 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5028A_503A
+2024-10-01 23:41:52,014 - INFO - Файл VT-5028A_503A_0.zip уже существует в папке VT-5028A_503A, пропускаем перемещение.
+2024-10-01 23:41:52,014 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5004E_501A
+2024-10-01 23:41:52,015 - INFO - Файл VT-5004E_501A_0.zip уже существует в папке VT-5004E_501A, пропускаем перемещение.
+2024-10-01 23:41:52,015 - INFO - Файл VT-5004E_501A_1.zip уже существует в папке VT-5004E_501A, пропускаем перемещение.
+2024-10-01 23:41:52,015 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5058C_502U
+2024-10-01 23:41:52,016 - INFO - Файл VT-5058C_502U_0.zip уже существует в папке VT-5058C_502U, пропускаем перемещение.
+2024-10-01 23:41:52,016 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5062F_504A
+2024-10-01 23:41:52,017 - INFO - Файл VT-5062F_504A_0.zip уже существует в папке VT-5062F_504A, пропускаем перемещение.
+2024-10-01 23:41:52,018 - INFO - Файл VT-5062F_504A_1.zip уже существует в папке VT-5062F_504A, пропускаем перемещение.
+2024-10-01 23:41:52,018 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5076A_501A
+2024-10-01 23:41:52,019 - INFO - Файл VT-5076A_501A_0.zip уже существует в папке VT-5076A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,019 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-1005E_501A
+2024-10-01 23:41:52,020 - INFO - Файл PG-1005E_501A_0.zip уже существует в папке PG-1005E_501A, пропускаем перемещение.
+2024-10-01 23:41:52,020 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1001B_501A
+2024-10-01 23:41:52,021 - INFO - Файл VT-1001B_501A_0.zip уже существует в папке VT-1001B_501A, пропускаем перемещение.
+2024-10-01 23:41:52,021 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5059C_503A
+2024-10-01 23:41:52,022 - INFO - Файл VT-5059C_503A_0.zip уже существует в папке VT-5059C_503A, пропускаем перемещение.
+2024-10-01 23:41:52,022 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5090A_504U
+2024-10-01 23:41:52,023 - INFO - Файл VT-5090A_504U_0.zip уже существует в папке VT-5090A_504U, пропускаем перемещение.
+2024-10-01 23:41:52,023 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5075A_501A
+2024-10-01 23:41:52,024 - INFO - Файл VT-5075A_501A_0.zip уже существует в папке VT-5075A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,025 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5012C_504A
+2024-10-01 23:41:52,026 - INFO - Файл VT-5012C_504A_0.zip уже существует в папке VT-5012C_504A, пропускаем перемещение.
+2024-10-01 23:41:52,026 - INFO - Файл VT-5012C_504A_1.zip уже существует в папке VT-5012C_504A, пропускаем перемещение.
+2024-10-01 23:41:52,026 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5020B_503A
+2024-10-01 23:41:52,027 - INFO - Файл VT-5020B_503A_0.zip уже существует в папке VT-5020B_503A, пропускаем перемещение.
+2024-10-01 23:41:52,027 - INFO - Файл VT-5020B_503A_1.zip уже существует в папке VT-5020B_503A, пропускаем перемещение.
+2024-10-01 23:41:52,027 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5074B_501A
+2024-10-01 23:41:52,028 - INFO - Файл VT-5074B_501A_0.zip уже существует в папке VT-5074B_501A, пропускаем перемещение.
+2024-10-01 23:41:52,030 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-5097D_501A
+2024-10-01 23:41:52,032 - INFO - Файл PG-5097D_501A_0.zip уже существует в папке PG-5097D_501A, пропускаем перемещение.
+2024-10-01 23:41:52,032 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2008A_501A
+2024-10-01 23:41:52,033 - INFO - Файл VT-2008A_501A_0.zip уже существует в папке VT-2008A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,033 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5060C_503A
+2024-10-01 23:41:52,034 - INFO - Файл VT-5060C_503A_0.zip уже существует в папке VT-5060C_503A, пропускаем перемещение.
+2024-10-01 23:41:52,034 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5091B_503U
+2024-10-01 23:41:52,035 - INFO - Файл VT-5091B_503U_0.zip уже существует в папке VT-5091B_503U, пропускаем перемещение.
+2024-10-01 23:41:52,035 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5037A_503A
+2024-10-01 23:41:52,036 - INFO - Файл VT-5037A_503A_0.zip уже существует в папке VT-5037A_503A, пропускаем перемещение.
+2024-10-01 23:41:52,036 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-2005B_501A
+2024-10-01 23:41:52,037 - INFO - Файл PG-2005B_501A_0.zip уже существует в папке PG-2005B_501A, пропускаем перемещение.
+2024-10-01 23:41:52,037 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-1005F_501A
+2024-10-01 23:41:52,038 - INFO - Файл PG-1005F_501A_0.zip уже существует в папке PG-1005F_501A, пропускаем перемещение.
+2024-10-01 23:41:52,039 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5063D_503A
+2024-10-01 23:41:52,040 - INFO - Файл VT-5063D_503A_0.zip уже существует в папке VT-5063D_503A, пропускаем перемещение.
+2024-10-01 23:41:52,040 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5091A_503U
+2024-10-01 23:41:52,040 - INFO - Файл VT-5091A_503U_0.zip уже существует в папке VT-5091A_503U, пропускаем перемещение.
+2024-10-01 23:41:52,040 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-5097A_501A
+2024-10-01 23:41:52,041 - INFO - Файл PG-5097A_501A_0.zip уже существует в папке PG-5097A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,042 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-3005C_501A
+2024-10-01 23:41:52,043 - INFO - Файл PG-3005C_501A_0.zip уже существует в папке PG-3005C_501A, пропускаем перемещение.
+2024-10-01 23:41:52,043 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5028B_503A
+2024-10-01 23:41:52,046 - INFO - Файл VT-5028B_503A_0.zip уже существует в папке VT-5028B_503A, пропускаем перемещение.
+2024-10-01 23:41:52,047 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3007A_501A
+2024-10-01 23:41:52,049 - INFO - Файл VT-3007A_501A_0.zip уже существует в папке VT-3007A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,049 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5064D_503A
+2024-10-01 23:41:52,051 - INFO - Файл VT-5064D_503A_0.zip уже существует в папке VT-5064D_503A, пропускаем перемещение.
+2024-10-01 23:41:52,051 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5058A_502U
+2024-10-01 23:41:52,052 - INFO - Файл VT-5058A_502U_0.zip уже существует в папке VT-5058A_502U, пропускаем перемещение.
+2024-10-01 23:41:52,052 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5074A_501A
+2024-10-01 23:41:52,053 - INFO - Файл VT-5074A_501A_0.zip уже существует в папке VT-5074A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,053 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5003B_501A
+2024-10-01 23:41:52,055 - INFO - Файл VT-5003B_501A_0.zip уже существует в папке VT-5003B_501A, пропускаем перемещение.
+2024-10-01 23:41:52,055 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5056B_503A
+2024-10-01 23:41:52,056 - INFO - Файл VT-5056B_503A_0.zip уже существует в папке VT-5056B_503A, пропускаем перемещение.
+2024-10-01 23:41:52,056 - INFO - Файл VT-5056B_503A_1.zip уже существует в папке VT-5056B_503A, пропускаем перемещение.
+2024-10-01 23:41:52,056 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5054B_503A
+2024-10-01 23:41:52,057 - INFO - Файл VT-5054B_503A_0.zip уже существует в папке VT-5054B_503A, пропускаем перемещение.
+2024-10-01 23:41:52,057 - INFO - Файл VT-5054B_503A_1.zip уже существует в папке VT-5054B_503A, пропускаем перемещение.
+2024-10-01 23:41:52,057 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5076B_501A
+2024-10-01 23:41:52,059 - INFO - Файл VT-5076B_501A_0.zip уже существует в папке VT-5076B_501A, пропускаем перемещение.
+2024-10-01 23:41:52,059 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2001A_501A
+2024-10-01 23:41:52,060 - INFO - Файл VT-2001A_501A_0.zip уже существует в папке VT-2001A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,060 - INFO - Файл VT-2001A_501A_1.zip уже существует в папке VT-2001A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,061 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5012A_504A
+2024-10-01 23:41:52,062 - INFO - Файл VT-5012A_504A_0.zip уже существует в папке VT-5012A_504A, пропускаем перемещение.
+2024-10-01 23:41:52,062 - INFO - Файл VT-5012A_504A_1.zip уже существует в папке VT-5012A_504A, пропускаем перемещение.
+2024-10-01 23:41:52,062 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1003E_501A
+2024-10-01 23:41:52,063 - INFO - Файл VT-1003E_501A_0.zip уже существует в папке VT-1003E_501A, пропускаем перемещение.
+2024-10-01 23:41:52,063 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5055C_503A
+2024-10-01 23:41:52,064 - INFO - Файл VT-5055C_503A_0.zip уже существует в папке VT-5055C_503A, пропускаем перемещение.
+2024-10-01 23:41:52,065 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5064B_503A
+2024-10-01 23:41:52,066 - INFO - Файл VT-5064B_503A_0.zip уже существует в папке VT-5064B_503A, пропускаем перемещение.
+2024-10-01 23:41:52,066 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1003D_501A
+2024-10-01 23:41:52,067 - INFO - Файл VT-1003D_501A_0.zip уже существует в папке VT-1003D_501A, пропускаем перемещение.
+2024-10-01 23:41:52,067 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-3005E_501A
+2024-10-01 23:41:52,068 - INFO - Файл PG-3005E_501A_0.zip уже существует в папке PG-3005E_501A, пропускаем перемещение.
+2024-10-01 23:41:52,068 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-5097C_501A
+2024-10-01 23:41:52,069 - INFO - Файл PG-5097C_501A_0.zip уже существует в папке PG-5097C_501A, пропускаем перемещение.
+2024-10-01 23:41:52,069 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3001A_501A
+2024-10-01 23:41:52,070 - INFO - Файл VT-3001A_501A_0.zip уже существует в папке VT-3001A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,070 - INFO - Файл VT-3001A_501A_1.zip уже существует в папке VT-3001A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,070 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5005C_501A
+2024-10-01 23:41:52,071 - INFO - Файл VT-5005C_501A_0.zip уже существует в папке VT-5005C_501A, пропускаем перемещение.
+2024-10-01 23:41:52,071 - INFO - Файл VT-5005C_501A_1.zip уже существует в папке VT-5005C_501A, пропускаем перемещение.
+2024-10-01 23:41:52,072 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5082B_503U
+2024-10-01 23:41:52,073 - INFO - Файл VT-5082B_503U_0.zip уже существует в папке VT-5082B_503U, пропускаем перемещение.
+2024-10-01 23:41:52,073 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2003C_501A
+2024-10-01 23:41:52,074 - INFO - Файл VT-2003C_501A_0.zip уже существует в папке VT-2003C_501A, пропускаем перемещение.
+2024-10-01 23:41:52,074 - INFO - Файл VT-2003C_501A_1.zip уже существует в папке VT-2003C_501A, пропускаем перемещение.
+2024-10-01 23:41:52,074 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5063B_503A
+2024-10-01 23:41:52,076 - INFO - Файл VT-5063B_503A_0.zip уже существует в папке VT-5063B_503A, пропускаем перемещение.
+2024-10-01 23:41:52,076 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1007B_501A
+2024-10-01 23:41:52,078 - INFO - Файл VT-1007B_501A_0.zip уже существует в папке VT-1007B_501A, пропускаем перемещение.
+2024-10-01 23:41:52,078 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2007B_501A
+2024-10-01 23:41:52,079 - INFO - Файл VT-2007B_501A_0.zip уже существует в папке VT-2007B_501A, пропускаем перемещение.
+2024-10-01 23:41:52,079 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5062B_504A
+2024-10-01 23:41:52,080 - INFO - Файл VT-5062B_504A_0.zip уже существует в папке VT-5062B_504A, пропускаем перемещение.
+2024-10-01 23:41:52,080 - INFO - Файл VT-5062B_504A_1.zip уже существует в папке VT-5062B_504A, пропускаем перемещение.
+2024-10-01 23:41:52,080 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5003F_501A
+2024-10-01 23:41:52,081 - INFO - Файл VT-5003F_501A_0.zip уже существует в папке VT-5003F_501A, пропускаем перемещение.
+2024-10-01 23:41:52,081 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5075C_501A
+2024-10-01 23:41:52,082 - INFO - Файл VT-5075C_501A_0.zip уже существует в папке VT-5075C_501A, пропускаем перемещение.
+2024-10-01 23:41:52,082 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3004A_501A
+2024-10-01 23:41:52,083 - INFO - Файл VT-3004A_501A_0.zip уже существует в папке VT-3004A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,084 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-1005A_501A
+2024-10-01 23:41:52,085 - INFO - Файл PG-1005A_501A_0.zip уже существует в папке PG-1005A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,085 - INFO - Файл PG-1005A_501A_0.zip уже существует в папке PG-1005A_501A, пропускаем перемещение.
+2024-10-01 23:41:52,085 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3001B_501A
+2024-10-01 23:41:52,087 - INFO - Файл VT-3001B_501A_0.zip перемещён в папку VT-3001B_501A
+2024-10-01 23:41:52,088 - INFO - Файл VT-3001B_501A_1.zip перемещён в папку VT-3001B_501A
+2024-10-01 23:41:52,088 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3003E_501A
+2024-10-01 23:41:52,090 - INFO - Файл VT-3003E_501A_0.zip перемещён в папку VT-3003E_501A
+2024-10-01 23:41:52,091 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5003G_501A
+2024-10-01 23:41:52,094 - INFO - Файл VT-5003G_501A_0.zip перемещён в папку VT-5003G_501A
+2024-10-01 23:41:52,094 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5001A_501A
+2024-10-01 23:41:52,096 - INFO - Файл VT-5001A_501A_0.zip перемещён в папку VT-5001A_501A
+2024-10-01 23:41:52,096 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5059M_503A
+2024-10-01 23:41:52,098 - INFO - Файл VT-5059M_503A_0.zip перемещён в папку VT-5059M_503A
+2024-10-01 23:41:52,098 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5074C_501A
+2024-10-01 23:41:52,100 - INFO - Файл VT-5074C_501A_0.zip перемещён в папку VT-5074C_501A
+2024-10-01 23:41:52,100 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1008A_501A
+2024-10-01 23:41:52,102 - INFO - Файл VT-1008A_501A_0.zip перемещён в папку VT-1008A_501A
+2024-10-01 23:41:52,102 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-3005D_501A
+2024-10-01 23:41:52,104 - INFO - Файл PG-3005D_501A_0.zip перемещён в папку PG-3005D_501A
+2024-10-01 23:41:52,105 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2004A_501A
+2024-10-01 23:41:52,106 - INFO - Файл VT-2004A_501A_0.zip перемещён в папку VT-2004A_501A
+2024-10-01 23:41:52,107 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5013C_504A
+2024-10-01 23:41:52,111 - INFO - Файл VT-5013C_504A_0.zip перемещён в папку VT-5013C_504A
+2024-10-01 23:41:52,112 - INFO - Файл VT-5013C_504A_1.zip перемещён в папку VT-5013C_504A
+2024-10-01 23:41:52,112 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5019A_503A
+2024-10-01 23:41:52,114 - INFO - Файл VT-5019A_503A_0.zip перемещён в папку VT-5019A_503A
+2024-10-01 23:41:52,115 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5082A_503U
+2024-10-01 23:41:52,117 - INFO - Файл VT-5082A_503U_0.zip перемещён в папку VT-5082A_503U
+2024-10-01 23:41:52,117 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-2007A_501A
+2024-10-01 23:41:52,119 - INFO - Файл VT-2007A_501A_0.zip перемещён в папку VT-2007A_501A
+2024-10-01 23:41:52,119 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5002E_501A
+2024-10-01 23:41:52,120 - INFO - Файл VT-5002E_501A_0.zip перемещён в папку VT-5002E_501A
+2024-10-01 23:41:52,121 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5055A_503A
+2024-10-01 23:41:52,123 - INFO - Файл VT-5055A_503A_0.zip перемещён в папку VT-5055A_503A
+2024-10-01 23:41:52,123 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-1005D_501A
+2024-10-01 23:41:52,125 - INFO - Файл PG-1005D_501A_0.zip перемещён в папку PG-1005D_501A
+2024-10-01 23:41:52,126 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-5097E_501A
+2024-10-01 23:41:52,129 - INFO - Файл PG-5097E_501A_0.zip перемещён в папку PG-5097E_501A
+2024-10-01 23:41:52,129 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5054D_503A
+2024-10-01 23:41:52,131 - INFO - Файл VT-5054D_503A_0.zip перемещён в папку VT-5054D_503A
+2024-10-01 23:41:52,132 - INFO - Файл VT-5054D_503A_1.zip перемещён в папку VT-5054D_503A
+2024-10-01 23:41:52,132 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5001H_501A
+2024-10-01 23:41:52,134 - INFO - Файл VT-5001H_501A_0.zip перемещён в папку VT-5001H_501A
+2024-10-01 23:41:52,134 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5059B_503A
+2024-10-01 23:41:52,136 - INFO - Файл VT-5059B_503A_0.zip перемещён в папку VT-5059B_503A
+2024-10-01 23:41:52,137 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5009A_504A
+2024-10-01 23:41:52,138 - INFO - Файл VT-5009A_504A_0.zip перемещён в папку VT-5009A_504A
+2024-10-01 23:41:52,139 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5064A_503A
+2024-10-01 23:41:52,142 - INFO - Файл VT-5064A_503A_0.zip перемещён в папку VT-5064A_503A
+2024-10-01 23:41:52,142 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5038A_503A
+2024-10-01 23:41:52,144 - INFO - Файл VT-5038A_503A_0.zip перемещён в папку VT-5038A_503A
+2024-10-01 23:41:52,145 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-1001C_501A
+2024-10-01 23:41:52,147 - INFO - Файл VT-1001C_501A_0.zip перемещён в папку VT-1001C_501A
+2024-10-01 23:41:52,147 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5085B_504U
+2024-10-01 23:41:52,149 - INFO - Файл VT-5085B_504U_0.zip перемещён в папку VT-5085B_504U
+2024-10-01 23:41:52,150 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5005E_501A
+2024-10-01 23:41:52,151 - INFO - Файл VT-5005E_501A_0.zip перемещён в папку VT-5005E_501A
+2024-10-01 23:41:52,152 - INFO - Файл VT-5005E_501A_1.zip перемещён в папку VT-5005E_501A
+2024-10-01 23:41:52,153 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3003B_501A
+2024-10-01 23:41:52,155 - INFO - Файл VT-3003B_501A_0.zip перемещён в папку VT-3003B_501A
+2024-10-01 23:41:52,156 - INFO - Файл VT-3003B_501A_1.zip перемещён в папку VT-3003B_501A
+2024-10-01 23:41:52,156 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5058B_502U
+2024-10-01 23:41:52,158 - INFO - Файл VT-5058B_502U_0.zip перемещён в папку VT-5058B_502U
+2024-10-01 23:41:52,158 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5057C_503A
+2024-10-01 23:41:52,161 - INFO - Файл VT-5057C_503A_0.zip перемещён в папку VT-5057C_503A
+2024-10-01 23:41:52,161 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5003C_501A
+2024-10-01 23:41:52,163 - INFO - Файл VT-5003C_501A_0.zip перемещён в папку VT-5003C_501A
+2024-10-01 23:41:52,163 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5013B_504A
+2024-10-01 23:41:52,165 - INFO - Файл VT-5013B_504A_0.zip перемещён в папку VT-5013B_504A
+2024-10-01 23:41:52,166 - INFO - Файл VT-5013B_504A_1.zip перемещён в папку VT-5013B_504A
+2024-10-01 23:41:52,167 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-3003C_501A
+2024-10-01 23:41:52,168 - INFO - Файл VT-3003C_501A_0.zip перемещён в папку VT-3003C_501A
+2024-10-01 23:41:52,169 - INFO - Файл VT-3003C_501A_1.zip перемещён в папку VT-3003C_501A
+2024-10-01 23:41:52,170 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5001F_501A
+2024-10-01 23:41:52,172 - INFO - Файл VT-5001F_501A_0.zip перемещён в папку VT-5001F_501A
+2024-10-01 23:41:52,172 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5019C_503A
+2024-10-01 23:41:52,174 - INFO - Файл VT-5019C_503A_0.zip перемещён в папку VT-5019C_503A
+2024-10-01 23:41:52,175 - INFO - Файл VT-5019C_503A_1.zip перемещён в папку VT-5019C_503A
+2024-10-01 23:41:52,175 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5054E_503A
+2024-10-01 23:41:52,179 - INFO - Файл VT-5054E_503A_0.zip перемещён в папку VT-5054E_503A
+2024-10-01 23:41:52,179 - INFO - Файл VT-5054E_503A_1.zip перемещён в папку VT-5054E_503A
+2024-10-01 23:41:52,180 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5001B_501A
+2024-10-01 23:41:52,181 - INFO - Файл VT-5001B_501A_0.zip перемещён в папку VT-5001B_501A
+2024-10-01 23:41:52,182 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-3005A_501A
+2024-10-01 23:41:52,184 - INFO - Файл PG-3005A_501A_0.zip перемещён в папку PG-3005A_501A
+2024-10-01 23:41:52,184 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5060D_503A
+2024-10-01 23:41:52,186 - INFO - Файл VT-5060D_503A_0.zip перемещён в папку VT-5060D_503A
+2024-10-01 23:41:52,186 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\PG-1005C_501A
+2024-10-01 23:41:52,188 - INFO - Файл PG-1005C_501A_0.zip перемещён в папку PG-1005C_501A
+2024-10-01 23:41:52,189 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5059G_503A
+2024-10-01 23:41:52,190 - INFO - Файл VT-5059G_503A_0.zip перемещён в папку VT-5059G_503A
+2024-10-01 23:41:52,191 - INFO - Создана папка: D:\IDC DOO\Docs - Design\_Serbia\Project\CS\DETAIL DESIGN CS (500)\3. ISO - ISOMETRIC DRAWING\_123\VT-5001G_501A
+2024-10-01 23:41:52,193 - INFO - Файл VT-5001G_501A_0.zip перемещён в папку VT-5001G_501A
+2024-10-01 23:41:52,210 - INFO - Перемещение завершено. Всего создано 199 папок. Обработано файлов: 260, перемещено файлов: 50
